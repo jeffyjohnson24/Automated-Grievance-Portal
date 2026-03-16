@@ -235,3 +235,5 @@ Submitted → Pending → In-Progress → Resolved
 ## 📝 License
 
 MIT License — free to use, modify, and distribute.
+
+Maintained / Contributed by: Jeffy Johnson
